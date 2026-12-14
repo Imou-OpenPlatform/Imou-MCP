@@ -1,0 +1,24 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "imou-open-mcp",
+  "displayName": "Imou Open",
+  "version": "0.1.0",
+  "description": "Connect your Imou account to list cameras, capture snapshots, adjust motion detection, and query AI Insight alarms through conversation.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "List my Imou cameras.",
+    "Take a snapshot from my living room camera.",
+    "Show alarms from yesterday."
+  ],
+  "author": {
+    "name": "Imou",
+    "url": "https://open.imoulife.com"
+  },
+  "homepage": "https://open.imoulife.com",
+  "keywords": [
+    "imou",
+    "camera",
+    "mcp",
+    "iot"
+  ]
+}

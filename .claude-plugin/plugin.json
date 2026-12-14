@@ -1,0 +1,10 @@
+{
+  "name": "imou-open-mcp",
+  "displayName": "Imou Open",
+  "version": "0.1.0",
+  "description": "Official Imou remote MCP for cameras and alarms (OAuth). Overseas endpoint: https://mcp.imoulife.com/mcp",
+  "author": {
+    "name": "Imou",
+    "url": "https://open.imoulife.com"
+  }
+}

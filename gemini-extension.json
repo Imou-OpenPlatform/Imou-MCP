@@ -1,0 +1,11 @@
+{
+  "name": "imou-open-mcp",
+  "version": "0.1.0",
+  "description": "Official Imou remote MCP for cameras, snapshots, motion detection, and AI Insight alarms (Imou account OAuth).",
+  "mcpServers": {
+    "imou": {
+      "url": "https://mcp.imoulife.com/mcp",
+      "type": "http"
+    }
+  }
+}
